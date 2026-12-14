@@ -181,6 +181,7 @@
 
 ```bash
 py -m pip install PyQt5 python-docx
+```
 ### 3.3.3. Условия хранения данных
 
 По умолчанию база данных `autopark.db` создаётся рядом с файлом программы. Если задана переменная окружения `AUTOPARK_DB`, приложение использует указанный в ней путь.
@@ -210,3 +211,5 @@ py -m pip install PyQt5 python-docx
 
    ```bash
    py -m pip install PyQt5 python-docx
+    ```
+   
